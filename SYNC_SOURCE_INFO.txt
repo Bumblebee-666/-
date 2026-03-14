@@ -1,0 +1,5 @@
+remote_code_root=/data/Lab105/huangjiapeng/triplet_goal_20260311
+remote_success_log=/data/Lab105/huangjiapeng/triplet_goal_20260311/logs/cremad_triplet_v3.log
+remote_success_ckpt_1=/data/Lab105/huangjiapeng/triplet_goal_20260311/ckpt/cremad_triplet_v3_main_CREMAD_epoch_48_acc_0.7648_audio_0.6411_visual_0.6290.pth
+remote_success_ckpt_2=/data/Lab105/huangjiapeng/triplet_goal_20260311/ckpt/cremad_triplet_v3_main_CREMAD_epoch_53_acc_0.7675_audio_0.6384_visual_0.6277.pth
+successful_epoch_example=epoch 50 | Acc 0.763 | Audio Acc 0.638 | Visual Acc 0.636

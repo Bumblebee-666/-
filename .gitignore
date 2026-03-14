@@ -1,0 +1,8 @@
+.serena/
+__pycache__/
+*.pyc
+*.pyo
+
+ckpt/
+logs/
+results/
